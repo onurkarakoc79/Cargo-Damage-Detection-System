@@ -1,0 +1,6 @@
+# KiCad auto-backups and local state
+*-backups/
+fp-info-cache
+*.kicad_prl
+# PlatformIO
+.pio/
